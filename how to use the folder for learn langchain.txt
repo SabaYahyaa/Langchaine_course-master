@@ -1,0 +1,34 @@
+1. go to \\wsl.localhost\Ubuntu-22.04\home\saba\Langchaine_course-master, then right click, and open with visual code,
+
+2. visual code will detect the dev container, and then open view and select Reopen dev to open the vitual env as a docker container,
+
+3. http://127.0.0.1:8888/lab  (jypter notebook is running by the contaier ID= 1846ecd0a328:
+
+ so do docker logs 1846ecd0a328 to get the url, http://127.0.0.1:8888/lab
+
+1846ecd0a328   infrastructure-langchain-app   "/bin/sh -c 'echo Co…"   About an hour ago   Up About a minute (healthy)   0.0.0.0:8501->8501/tcp, [::]:8501->8501/tcp, 0.0.0.0:8888->8888/tcp, [::]:8888->8888/tcp   formation-langchain-app
+bea30dfb7dc9   ollama/ollama:latest           "/bin/ollama serve"      About an hour ago   Up About an hour (healthy)    0.0.0.0:11434->11434/tcp, [::]:11434->11434/tcp   
+
+
+
+when open= http://127.0.0.1:8888/lab, the folder will be open that contains the langchain
+
+then do the exercise
+
+I will understand the following:
+------------------------------------
+LLMs
+prompts
+chains
+LCEL
+parsers
+memory
+RAG
+agents
+streaming
+tools
+vector DBs
+
+
+
+#  exercise 1
